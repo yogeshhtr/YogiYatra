@@ -1,0 +1,3 @@
+HSPLcom/yogi/yatra/**->**(**)**
+Lcom/yogi/yatra/**;
+HSPLkotlin/**->**(**)**
